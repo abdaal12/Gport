@@ -1,0 +1,13 @@
+.footer {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 32px clamp(16px, 5vw, 80px);
+  text-align: center;
+}
+
+.footer__text {
+  color: #334155;
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.footer__name { color: var(--accent); font-weight: 600; }
